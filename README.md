@@ -10,9 +10,6 @@
 </a>
 </p>
 
-- 🔭 I’m currently working on **Badhau Gyan**  
-- 🌱 I’m currently learning **MEAN Stack**  
-- 💬 Ask me about **React, Node JS, PostgreSQL**  
 - 📫 How to reach me **Aadityasigdel953@gmail.com**
 
 <a href="https://www.linkedin.com/in/aaditya-sigdel-902539284/" target="_blank" rel="noopener noreferrer">
