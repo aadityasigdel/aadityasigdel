@@ -1,4 +1,4 @@
- # Aaditya Sigdel
+# Aaditya Sigdel
 
 Frontend and backend developer building practical web and desktop applications with React, TypeScript, Node.js, and PostgreSQL.
 
