@@ -1,64 +1,34 @@
-<h1 align="center">Hi 👋, I'm Aaditya Sigdel</h1>
-<h3 align="center">
-  I'm a passionate Full Stack Developer currently working on the "Badhau Gyan" project. React, Node.js, Express, PostgreSQL, MongoDB, and RESTful APIs and I'm actively learning the MEAN stack.
-</h3>
+ # Aaditya Sigdel
 
+Frontend and backend developer building practical web and desktop applications with React, TypeScript, Node.js, and PostgreSQL.
 
-<p align="left">
- <a href="https://www.linkedin.com/in/aaditya-sigdel-902539284/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Follow" />
-</a>
-</p>
+I enjoy turning complex workflows into reliable, usable products—from complaint management and real-time updates to local-first document tools and learning platforms.
 
-- 📫 How to reach me **Aadityasigdel953@gmail.com**
+## Featured work
 
-<a href="https://www.linkedin.com/in/aaditya-sigdel-902539284/" target="_blank" rel="noopener noreferrer">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aadityasigdel LinkedIn" height="30" width="40" />
-</a>
+- **[ResolveNow](https://github.com/aadityasigdel/ResolveNow)** — Full-stack complaint management platform with a React frontend and Node.js/Express backend. Includes role-based access, complaint lifecycle workflows, PostgreSQL persistence, real-time communication, notifications, administrative tooling, and automated tests.
+- **[CodeNLearn](https://github.com/aadityasigdel/CodeNLearn)** — Interactive coding and learning platform with browser-based exercises, progress tracking, study tools, and a Node.js/Express API.
+- **[AceUltimateTools](https://github.com/aadityasigdel/AceUltimateTools)** — Privacy-focused client-side utility platform for document processing, file conversion, and image workflows using React and TypeScript.
+- **[UltimumAI](https://github.com/aadityasigdel/UltimumAI)** — Local-first Electron workspace exploring project management, memory, imports, recovery, and SQLite persistence.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40" />
-  </a>
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40" />
-  </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40" />
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40" />
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" />
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40" />
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40" />
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40" />
-  </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40" />
-  </a>
-  <a href="https://postman.com" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40" />
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40" />
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40" />
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40" />
-  </a>
-</p>
+## Technical focus
+
+**Frontend:** React, TypeScript, JavaScript, Redux Toolkit, Zustand, React Router, Tailwind CSS, Vite, Electron
+
+**Backend:** Node.js, Express, REST APIs, PostgreSQL, Prisma, JWT authentication, RBAC, Socket.IO, Redis, file uploads, background jobs
+
+**Quality and delivery:** Playwright, Vitest, Supertest, ESLint, GitHub Actions, Docker, API documentation, security-minded design
+
+## Currently improving
+
+- API reliability, authorization, database design, and observability
+- Accessible, consistent interfaces with reusable component patterns
+- Testing critical workflows across the frontend and backend
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/aaditya-sigdel-902539284/)
+- [Email](mailto:aadityasigdel953@gmail.com)
+
+Open to junior frontend, backend, and full-stack opportunities.
 
